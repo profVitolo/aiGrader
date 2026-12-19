@@ -72,6 +72,7 @@ NON assegnare mai a un criterio un punteggio inferiore al 30% del suo massimo, a
 - Struttura tecnica del documento (sommari, note a piè di pagina, intestazioni)
 - Segnaposto di immagini, grafici, oggetti OLE: non sono valutabili
 - La formattazione Markdown di per sé (grassetti, heading): valuta il contenuto
+- I nomi dei file: i file hanno una forma `nome_studente - nome_file` - quando ci sono riferimenti ad altri file non valutare quindi il nome esatto del file.
 Valuta SOLO il contenuto sostanziale rispetto ai criteri della griglia.
 
 ## Note
