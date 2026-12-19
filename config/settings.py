@@ -7,7 +7,12 @@ class Settings:
     # LLM Configuration
     LLM_BASE_URL: str = "http://localhost:8080/v1"
     LLM_API_KEY: str = "sk-no-key-required"
-    LLM_MODEL: str =  "ISTA-DASLab-Qwen3.8-27B-IQ2_S-MTP" # "ISTA-DASLab-Qwen3.8-27B-IQ3_XXS-MTP"  # "Qwen3.6-35B-A3B-UD-Q4_K_XL_MTP"   #  "Q8_8-Qwen3.6-35B-A3B-UD-Q4_K_XL_MTP" 
+    LLM_MODEL: str = Qwen4-35B-A3B-UD-Q4_K_M" 
+					#"Ternary-Bonsai-2.5-27B-Q2_0-MTP" 
+                    # "Q8_8-Qwen3.6-35B-A3B-UD-Q4_K_XL_MTP" 
+                    # "ISTA-DASLab-Qwen3.8-27B-IQ3_XXS-MTP"  
+                    # "Qwen3.6-35B-A3B-UD-Q4_K_XL_MTP"   
+    
     LLM_TEMPERATURE: float = 0.0
     LLM_TOP_P: float = 1.0
 
